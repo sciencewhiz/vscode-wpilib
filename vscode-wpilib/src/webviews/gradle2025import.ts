@@ -215,8 +215,7 @@ export class Gradle2025Import extends WebViewBase<Gradle2025Request> {
     if (!cpp) {
       try {
         const gradleContents = await readFile(gradleFile, 'utf8');
-        const MAIN_CLASS_REGEX = 'def ROBOT_MAIN_CLASS = "(.+)"';
-        const regexRes = new RegExp(MAIN_CLASS_REGEX, 'g').exec(gradleContents);
+        const regexRes = /def ROBOT_MAIN_CLASS = "(.+)"/g.exec(gradleContents);
         if (regexRes !== null && regexRes.length === 2) {
           javaRobotPackage = regexRes[1];
         }
