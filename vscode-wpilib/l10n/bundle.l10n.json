@@ -57,7 +57,6 @@
   "Yes (Current Window)": "Yes (Current Window)",
   "Yes (New Window)": "Yes (New Window)",
   "Not Installed": "Not Installed",
-  "WPILib": "WPILib",
   "Open WPILib Project Information": "Open WPILib Project Information",
   "unknown": "unknown",
   "WPILib Information:\nProject Version: {0}\nGradleRIO Version: {1}\nVS Code Version: {2}\nWPILib Extension Version: {3}\nLanguage: {4}\nC++ Extension Version: {5}\nJava Extension Version: {6}\nJava Debug Extension Version: {7}\nJava Dependencies Extension Version: {8}\nJava Version: {9}\nJava Location: {10}\nVendor Libraries: {11}\nVS Code Extensions: {12}\n": "WPILib Information:\nProject Version: {0}\nGradleRIO Version: {1}\nVS Code Version: {2}\nWPILib Extension Version: {3}\nLanguage: {4}\nC++ Extension Version: {5}\nJava Extension Version: {6}\nJava Debug Extension Version: {7}\nJava Dependencies Extension Version: {8}\nJava Version: {9}\nJava Location: {10}\nVendor Libraries: {11}\nVS Code Extensions: {12}\n",

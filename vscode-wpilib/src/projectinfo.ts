@@ -64,7 +64,7 @@ export class ProjectInfoGatherer {
     this.externalApi = externalApi;
 
     this.statusBar = vscode.window.createStatusBarItem(vscode.StatusBarAlignment.Right, 0);
-    this.statusBar.text = vscode.l10n.t('WPILib');
+    this.statusBar.text = 'WPILib';
     this.statusBar.tooltip = vscode.l10n.t('Open WPILib Project Information');
     this.statusBar.command = 'wpilibcore.getProjectInformation';
     this.disposables.push(this.statusBar);

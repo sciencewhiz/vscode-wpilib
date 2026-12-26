@@ -26,6 +26,7 @@ const noLiteralStringRule = [
         '[0-9!-/:-@[-`{-~]+',
         '[A-Z][A-Z0-9_-]*',
         'use strict',
+        'WPILib',
         // Lowercase-first machine tokens: identifiers (including
         // camelCase), language/team codes, file names and extensions,
         // CLI flags, and paths. Display strings are sentences or
